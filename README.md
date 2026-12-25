@@ -1,6 +1,6 @@
 # Global Capitals & Climate Snapshot (2026)
 
-A two-API data curation and exploratory analysis project built after studying CampusX's API-to-DataFrame workflow, upgraded with raw JSON backups, chunked fetching, timeout/retry handling, merge assertions, and separate chart exports.
+A two-API data curation and exploratory analysis project built after studying workflow, upgraded with raw JSON backups, chunked fetching, timeout/retry handling, merge assertions, and separate chart exports.
 
 ## Data Sources
 - **Country & Capital Metadata:** World Bank Countries API (`api.worldbank.org/v2/country`)
