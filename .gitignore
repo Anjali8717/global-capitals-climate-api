@@ -1,0 +1,4 @@
+.ipynb_checkpoints/
+__pycache__/
+data/raw_worldbank_countries.json
+*.tmp
