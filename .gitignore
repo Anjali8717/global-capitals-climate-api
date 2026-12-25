@@ -1,4 +1,12 @@
 .ipynb_checkpoints/
+<<<<<<< HEAD
+**/.ipynb_checkpoints/
+=======
+>>>>>>> c3c190c92b7ef71f0c4ce8ed73483f8aa7aa8744
+__pycache__/
+data/raw_worldbank_countries.json
+*.tmp
+.ipynb_checkpoints/
 **/.ipynb_checkpoints/
 __pycache__/
 data/raw_worldbank_countries.json
